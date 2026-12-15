@@ -59,9 +59,10 @@ Sou estudante de Engenharia de Software com foco em Engenharia de Dados. Possuo 
 
 * PYTHON
 * SQL - PostgreSql
-* Databricks
+* Fabric
 * Docker
 * AWS - S3/ EC2
+* Azure
 * Git & GitHub
 
 
