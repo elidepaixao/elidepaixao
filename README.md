@@ -33,6 +33,7 @@ Sou estudante de Engenharia de Software com foco em Engenharia de Dados. Possuo 
 
 ## Projetos em Destaque
 
+* **Agente Financeiro com IA Generativa e Pandas:** Agente de Inteligência Artificial em Python que analisa faturas de cartão de crédito em CSV, realiza limpeza e categorização automática com Pandas e utiliza Function Calling (Tools) com a API do Google Gemini para responder perguntas em linguagem natural com precisão matemática.
 * **Solução End-to-End de Dados:** Desenvolvimento de pipeline estruturado com dbt e ingestão em banco relacional PostgreSQL, incluindo a criação de dashboards no Looker Studio para análise de margem e canais baseados em fatos e dados
 * **Pipeline ELT com Apache Airflow:** Automação de extração, transformação e carga de dados utilizando Apache Airflow (via Astro CLI) e Docker, processando dados locais via Pandas e carregando em destino PostgreSQL
 * **Chatbot com IA Integrada:** Aplicação web interativa desenvolvida com Python e Streamlit, integrada à API da OpenAI (GPT-4o), mantendo histórico de conversas em interface responsiva com validação segura de credenciais
